@@ -26,7 +26,7 @@ Reusable roles, rules, skills, and cross-agent instructions designed to stay dec
 
 ## Local Setup
 
-Clone this repository to `~/agents`, create the base `~/.agents` directory, and link the shared assets:
+Clone this repository to `~/agents` or `/workspaces` for codespaces, create the base `~/.agents` directory, and link the shared assets:
 
 ```bash
 mkdir -p ~/.agents
