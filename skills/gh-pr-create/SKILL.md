@@ -20,6 +20,6 @@ Verify branch readiness and open a GitHub pull request via `gh`.
 - Issue Linking: Reference any related or resolved issue (e.g., `Closes #<id>`).
 
 ## Execution
-1. Draft the PR body using the resolved template.
-2. Run `gh pr create --title "<title>" --body-file <tmp-file>` (following `rules/cli.md` for temporary file handling).
+1. Draft the PR body using the resolved template into a temporary file in the active harness's session scratch directory.
+2. Run `gh pr create --title "<title>" --body-file <scratch-file>`.
 3. Return the created pull request URL.

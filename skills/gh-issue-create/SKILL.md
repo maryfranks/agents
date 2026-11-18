@@ -15,6 +15,6 @@ Draft and file a GitHub issue via `gh` using `~/.agents/templates/github-issue.m
 - Template Structure: Populate all sections from `~/.agents/templates/github-issue.md`.
 
 ## Execution
-1. Draft the issue body following `~/.agents/templates/github-issue.md`.
-2. Run `gh issue create --title "<title>" --body-file <tmp-file>` (following `rules/cli.md` for temporary file handling).
+1. Draft the issue body following `~/.agents/templates/github-issue.md` into a temporary file in the active harness's session scratch directory.
+2. Run `gh issue create --title "<title>" --body-file <scratch-file>`.
 3. Return the created issue URL and number.
